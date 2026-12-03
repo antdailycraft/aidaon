@@ -10,7 +10,7 @@ const works = [
   ...projectArchive.flatMap((group,i) => group.projects.map((p,j) => ({ name:p.name, copy:p.summary, group:group.category, url:`/#work-${i}-${j}`, image:p.image }))),
 ];
 ---
-<Layout title="프로젝트 갤러리 | AIDAON">
+<Layout title="프로젝트 갤러리 | AIDAON" description="ETF Finder, Agora, Dooti 등 AIDAON이 만드는 제품과 공개 도구를 살펴보고, 분야별 프로젝트의 기능과 작업 내용을 확인하세요.">
   <main>
     <header><a href="/">← AIDAON</a><h1>프로젝트 갤러리</h1>
       <nav aria-label="분야 필터" hidden>{['전체', ...groups].map((g,i) => <button aria-pressed={i===0} data-group={g}>{g}</button>)}</nav>
