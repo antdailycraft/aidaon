@@ -20,8 +20,6 @@ a:focus-visible { outline: 3px solid #df5936; outline-offset: 4px; }
 .mast,.hero-actions,.links,.footer,nav,.section-title { display: flex; align-items: center; }
 .mast,.section-title,.footer { justify-content: space-between; }
 .mast { min-height: 72px; border-bottom: 1px solid #42485b; }
-.brand { display: inline-flex; align-items: center; gap: 10px; font: 800 25px/1 system-ui,sans-serif; letter-spacing: -.065em; text-decoration: none; }
-.brand i { width: 20px; height: 23px; display: block; background: repeating-linear-gradient(90deg,var(--red) 0 3px,transparent 3px 5px); transform: skew(-18deg); }
 nav { gap: clamp(14px,3vw,42px); }
 nav a,.hero-actions a,.links a,.endnotes a,.footer a { display: inline-flex; align-items: center; min-height: 44px; }
 nav a,.hero-actions a { text-decoration: none; }

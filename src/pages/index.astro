@@ -1,4 +1,5 @@
 ---
+import CompanyLogo from '../components/CompanyLogo.astro';
 import Layout from '../layouts/Layout.astro';
 import { projectArchive } from '../data/project-archive';
 import { publicTools } from '../data/public-tools';
@@ -13,7 +14,7 @@ const latestPost = await getLatestPost();
   <a class="skip" href="#content">본문 바로가기</a>
   <header class="cover">
     <div class="wrap mast">
-      <a class="brand" href="/" aria-label="AIdaon 홈"><i aria-hidden="true"></i>AIdaon</a>
+      <a class="brand" href="/" aria-label="AIdaon 홈"><CompanyLogo background="dark" /></a>
       <nav aria-label="주요 메뉴"><a href="#products">제품</a><a href="#studio">스튜디오</a><a href="#journal">블로그</a></nav>
     </div>
   </header>
@@ -76,5 +77,5 @@ const latestPost = await getLatestPost();
       <section id="contact"><span class="eyebrow">Contact</span><h2>소식과 연락</h2><p>제품 소식 신청과 연락 창구를 준비하고 있습니다.</p></section>
     </div>
   </main>
-  <footer class="wrap footer"><strong>© AIdaon</strong><a href="/privacy/">개인정보처리방침</a></footer>
+  <footer class="wrap footer"><span>© <CompanyLogo /></span><a href="/privacy/">개인정보처리방침</a></footer>
 </Layout>
