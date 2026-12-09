@@ -1,4 +1,5 @@
 ---
+import CompanyLogo from '../../components/CompanyLogo.astro';
 import Layout from '../../layouts/Layout.astro';
 import { products } from '../../data/products';
 import { publicTools } from '../../data/public-tools';
@@ -12,7 +13,7 @@ const works = [
 ---
 <Layout title="프로젝트 갤러리 | AIDAON">
   <main>
-    <header><a href="/">← AIDAON</a><h1>프로젝트 갤러리</h1>
+    <header><a href="/" aria-label="AIdaon 홈"><CompanyLogo background="dark" /></a><h1>프로젝트 갤러리</h1>
       <nav aria-label="분야 필터" hidden>{['전체', ...groups].map((g,i) => <button aria-pressed={i===0} data-group={g}>{g}</button>)}</nav>
     </header>
     <section class="viewport" aria-label="프로젝트 목록" tabindex="0">

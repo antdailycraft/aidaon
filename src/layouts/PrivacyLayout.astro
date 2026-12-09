@@ -1,4 +1,5 @@
 ---
+import CompanyLogo from '../components/CompanyLogo.astro';
 import Layout from './Layout.astro';
 interface Props {
   name: string;
@@ -8,7 +9,7 @@ const {name, description} = Astro.props;
 ---
 <Layout title={`${name} 개인정보처리방침 초안 | AIDAON`} description={description}>
   <div class="document">
-    <header><a href="/">AIDAON</a></header>
+    <header><a href="/" aria-label="AIdaon 홈"><CompanyLogo background="adaptive" /></a></header>
     <main>
       <p class="draft">검토 중인 초안</p>
       <h1>{name}<br />개인정보처리방침</h1>

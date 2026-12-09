@@ -1,0 +1,18 @@
+---
+interface Props {
+  background?: 'light' | 'dark' | 'adaptive';
+}
+const { background = 'light' } = Astro.props;
+const color = '/brand/ci-v1/AIdaon-Color-G.svg';
+const reverse = '/brand/ci-v1/AIdaon-Mono-V-Reverse.svg';
+---
+<picture class:list={['company-logo', background]}>
+  {background === 'adaptive' && <source media="(prefers-color-scheme: dark)" srcset={reverse} />}
+  <img src={background === 'dark' ? reverse : color} width="112" height="28" alt="AIdaon" />
+</picture>
+<style>
+  .company-logo { display: inline-flex; padding: 12px; vertical-align: middle; }
+  .light, .adaptive { background: white; }
+  @media (prefers-color-scheme: dark) { .adaptive { background: transparent; } }
+  img { display: block; }
+</style>
